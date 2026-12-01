@@ -64,7 +64,7 @@ Year,Day,Part,BadEntries,R,Py,Instructions,Image,Start_R,Complete_R,Start_Py,Com
 2024,3,1,-1,1,1,1,1,2024120X,2024120X,20261115,20261115,6,0,10,1,1,155955228,,,20261115,Used chatgpt to rewrtie with regex for that learning
 2024,3,2,-1,1,1,1,1,2024120X,2024120X,20261115,20261115,3,0,5,1,1,100189366,,,20261115,No additional help needed for rewrtie
 2025,3,1,-1,1,,,,2025120X,2025120X,,,4,0,,,,17085,,,20261118,Completely rewrote to make recursive
-2025,3,2,-1,1,,,,2025120X,2025120X,,,0,0,,,,1.69408E+14,,,20261118,Completely rewrote to make recursive. Difficulty is zero because if the first part is parameterised there is no difference
+2025,3,2,-1,1,,,,2025120X,2025120X,,,0,0,,,,1.69E+14,,,20261118,Completely rewrote to make recursive. Difficulty is zero because if the first part is parameterised there is no difference
 2015,4,1,,,,,,,,,,,,,,,,,,,
 2015,4,2,,,,,,,,,,,,,,,,,,,
 2016,4,1,,,,,,,,,,,,,,,,,,,
@@ -523,3 +523,5 @@ Year,Day,Part,BadEntries,R,Py,Instructions,Image,Start_R,Complete_R,Start_Py,Com
 2023,25,2,,,,,,,,,,,,,,,,,,,
 2024,25,1,,,,,,,,,,,,,,,,,,,
 2024,25,2,,,,,,,,,,,,,,,,,,,
+2026,1,1,0,1,1,1,1,20261201,20261201,20261201,20261201,0,0,10,1,1,261880080,,,,
+2026,1,2,0,1,1,1,1,20261201,20261201,20261201,20261201,0,0,10,1,1,80366627,,,,
