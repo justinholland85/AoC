@@ -127,8 +127,6 @@ def F_Part_2(Data):
     for i in range(len(On)):
          Numbers["On"] += Numbers["Start"].between(On.iloc[i], Off[i], inclusive="neither").astype(int)
 
-
-    Numbers['On']   = 0
     SumProd = sum(Numbers.X * Numbers.Y * Numbers.On)
 
     return  SumProd
