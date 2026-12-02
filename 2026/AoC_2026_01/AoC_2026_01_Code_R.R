@@ -26,11 +26,6 @@ setwd(Dir)
 Data.0      <-  readLines(Name.Data.0)
 Data.1      <-  readLines(Name.Data.1)
 
-#====================================================================================================#
-# Revision Note 20261118
-#====================================================================================================#
-# Completely re-wrote to make recursive. Knowledge of what was to come of course informed the first 
-#  solution to be the general one. 
 
 
 
